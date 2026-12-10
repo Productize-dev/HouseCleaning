@@ -3,7 +3,7 @@
 import { Award, Calendar, MapPin, ShieldCheck, Sparkles } from "lucide-react";
 
 import { FadeIn, StaggerChildren, StaggerItem } from "@/components/motion/fade-in";
-import { Leaf } from "@/components/seasonal/leaf";
+import { Snowflake } from "@/components/seasonal/snowflake";
 import { business, trustPoints } from "@/lib/business";
 
 const iconMap = {
@@ -20,8 +20,8 @@ export function TrustBar() {
       className="relative overflow-hidden border-y border-border bg-white py-16 sm:py-20"
     >
       {business.showSeasonalDecor && (
-        <Leaf
-          variant="maple"
+        <Snowflake
+          variant="crystal"
           tone="brand"
           className="pointer-events-none absolute right-6 top-6 size-10 opacity-15 sm:size-14"
         />

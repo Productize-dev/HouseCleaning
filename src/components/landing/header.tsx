@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Clock, Mail, Phone } from "lucide-react";
 
 import { MobileNav } from "@/components/landing/mobile-nav";
-import { Leaf } from "@/components/seasonal/leaf";
+import { Snowflake } from "@/components/seasonal/snowflake";
 import { buttonVariants } from "@/components/ui/button";
 import { business, navLinks } from "@/lib/business";
 import { cn } from "@/lib/utils";
@@ -18,7 +18,7 @@ export function Header() {
             className="inline-flex items-center gap-1.5 font-medium hover:underline"
           >
             {business.showSeasonalDecor && (
-              <Leaf variant="maple" className="size-3.5 text-[#f0d9a8]" />
+              <Snowflake variant="crystal" className="size-3.5 text-[#f7d6dc]" />
             )}
             {business.promo}
           </Link>

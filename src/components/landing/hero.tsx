@@ -12,8 +12,8 @@ import {
   Star,
 } from "lucide-react";
 
-import { Leaf } from "@/components/seasonal/leaf";
-import { LeafField } from "@/components/seasonal/leaf-field";
+import { Snowflake } from "@/components/seasonal/snowflake";
+import { SnowflakeField } from "@/components/seasonal/snowflake-field";
 import { buttonVariants } from "@/components/ui/button";
 import {
   business,
@@ -37,7 +37,7 @@ export function Hero() {
       className="relative overflow-hidden bg-white"
     >
       {business.showSeasonalDecor && (
-        <LeafField density="hero" className="opacity-50" />
+        <SnowflakeField density="hero" className="opacity-50" />
       )}
 
       <div className="container-narrow relative z-10 py-16 sm:py-20 lg:py-24">
@@ -55,9 +55,9 @@ export function Hero() {
               >
                 <div className="flex shrink-0 flex-col items-center justify-center bg-brand px-4 py-4 text-white sm:px-5 sm:py-5">
                   {business.showSeasonalDecor && (
-                    <Leaf
-                      variant="maple"
-                      className="mb-1 size-5 text-[#ffe0a8] sm:size-6"
+                    <Snowflake
+                      variant="crystal"
+                      className="mb-1 size-5 text-[#f7d6dc] sm:size-6"
                     />
                   )}
                   <span className="text-3xl font-black leading-none tracking-tight sm:text-4xl lg:text-5xl">
@@ -69,10 +69,10 @@ export function Hero() {
                 </div>
                 <div className="flex min-w-0 flex-1 flex-col justify-center gap-1 px-4 py-4 sm:px-5 sm:py-5">
                   <p className="text-base font-bold leading-snug text-foreground sm:text-lg">
-                    First cleaning — Thanksgiving special
+                    First cleaning — Christmas special
                   </p>
                   <p className="text-sm leading-snug text-muted-foreground sm:text-base">
-                    Guest-ready deep clean before the holiday. New clients only.
+                    Guest-ready deep clean before the holidays. New clients only.
                   </p>
                   <span className="mt-1 inline-flex items-center gap-1 text-sm font-semibold text-brand">
                     Claim offer
@@ -218,15 +218,15 @@ export function Hero() {
           >
             {business.showSeasonalDecor && (
               <>
-                <Leaf
-                  variant="maple"
+                <Snowflake
+                  variant="crystal"
                   tone="brand"
-                  className="absolute -right-2 -top-3 z-20 size-12 rotate-[16deg] opacity-80 animate-leaf-drift sm:size-16"
+                  className="absolute -right-2 -top-3 z-20 size-12 rotate-[16deg] opacity-80 animate-snow-drift sm:size-16"
                 />
-                <Leaf
-                  variant="oak"
-                  tone="amber"
-                  className="absolute -bottom-3 -left-2 z-20 size-10 -rotate-[18deg] opacity-70 animate-leaf-drift-delayed sm:size-14"
+                <Snowflake
+                  variant="star"
+                  tone="frost"
+                  className="absolute -bottom-3 -left-2 z-20 size-10 -rotate-[18deg] opacity-70 animate-snow-drift-delayed sm:size-14"
                 />
               </>
             )}
@@ -234,11 +234,11 @@ export function Hero() {
             <Link
               href="/services/deep-cleaning"
               className="image-frame relative block aspect-square ring-1 ring-brand/15 transition hover:ring-brand/35"
-              aria-label="Thanksgiving cleaning special — 20% off first cleaning. Learn about deep cleaning."
+              aria-label="Christmas cleaning special — 20% off first cleaning. Learn about deep cleaning."
             >
               <Image
-                src={stockImages.thanksgivingFlyer.src}
-                alt={stockImages.thanksgivingFlyer.alt}
+                src={stockImages.livingRoomDetail.src}
+                alt={stockImages.livingRoomDetail.alt}
                 fill
                 priority
                 className="object-cover object-center"

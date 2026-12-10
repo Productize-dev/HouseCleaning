@@ -4,8 +4,8 @@ import Link from "next/link";
 import { Calendar, Mail, MapPin, Phone } from "lucide-react";
 
 import { FadeIn } from "@/components/motion/fade-in";
-import { Leaf } from "@/components/seasonal/leaf";
-import { LeafField } from "@/components/seasonal/leaf-field";
+import { Snowflake } from "@/components/seasonal/snowflake";
+import { SnowflakeField } from "@/components/seasonal/snowflake-field";
 import { buttonVariants } from "@/components/ui/button";
 import { business } from "@/lib/business";
 import { cn } from "@/lib/utils";
@@ -21,9 +21,9 @@ export function ContactCta() {
         <FadeIn>
           <div className="relative overflow-hidden rounded-[2rem] border border-brand/20 bg-accent shadow-[var(--shadow-premium)]">
             {business.showSeasonalDecor && (
-              <LeafField density="band" className="opacity-40" />
+              <SnowflakeField density="band" className="opacity-40" />
             )}
-            <div className="orange-glow -right-10 -top-10 size-56" aria-hidden />
+            <div className="holiday-glow -right-10 -top-10 size-56" aria-hidden />
 
             <div className="relative px-6 py-12 sm:px-12 sm:py-16">
               <div className="mx-auto max-w-2xl text-center">
@@ -32,7 +32,7 @@ export function ContactCta() {
                   className="promo-chip"
                 >
                   {business.showSeasonalDecor && (
-                    <Leaf variant="maple" tone="brand" className="size-4" />
+                    <Snowflake variant="crystal" tone="brand" className="size-4" />
                   )}
                   {business.promo}
                 </Link>

@@ -3,7 +3,7 @@
 import Image from "next/image";
 
 import { StaggerChildren, StaggerItem } from "@/components/motion/fade-in";
-import { LeafField } from "@/components/seasonal/leaf-field";
+import { SnowflakeField } from "@/components/seasonal/snowflake-field";
 import { business } from "@/lib/business";
 import { showcaseItems } from "@/lib/images";
 
@@ -14,7 +14,7 @@ export function ShowcaseBand() {
       className="relative overflow-hidden border-y border-border bg-white py-0"
     >
       {business.showSeasonalDecor && (
-        <LeafField density="band" className="z-10 opacity-35" />
+        <SnowflakeField density="band" className="z-10 opacity-35" />
       )}
       <StaggerChildren className="grid border-t border-border md:grid-cols-3">
         {showcaseItems.map((item, index) => (

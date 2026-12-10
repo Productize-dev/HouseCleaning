@@ -25,8 +25,8 @@ export const business = {
   serviceRegion: "Milwaukee, Kenosha, Racine, and Waukesha Counties",
   serviceRegionShort: "4-county service area",
   promo:
-    "Guest-ready before Thanksgiving — 20% OFF your first deep clean",
-  /** Toggle autumn leaf accents without touching SEO content */
+    "Holiday-ready before Christmas — 20% OFF your first deep clean",
+  /** Toggle Christmas snowflake accents without touching SEO content */
   showSeasonalDecor: true,
   nextdoorUrl:
     "https://nextdoor.com/page/fresh-cleaning-greenfield-wi",

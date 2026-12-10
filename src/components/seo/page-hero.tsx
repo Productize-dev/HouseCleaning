@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
 
-import { Leaf } from "@/components/seasonal/leaf";
+import { Snowflake } from "@/components/seasonal/snowflake";
 import { buttonVariants } from "@/components/ui/button";
 import { business } from "@/lib/business";
 import { stockImages } from "@/lib/images";
@@ -25,14 +25,14 @@ export function PageHero({
     <section className="relative overflow-hidden border-b border-border bg-white">
       {business.showSeasonalDecor && (
         <>
-          <Leaf
-            variant="maple"
+          <Snowflake
+            variant="crystal"
             tone="brand"
             className="pointer-events-none absolute right-6 top-8 size-12 rotate-[18deg] opacity-25 sm:right-16 sm:size-16"
           />
-          <Leaf
-            variant="oak"
-            tone="amber"
+          <Snowflake
+            variant="star"
+            tone="frost"
             className="pointer-events-none absolute bottom-8 right-[28%] size-10 -rotate-[16deg] opacity-20"
           />
         </>
@@ -82,7 +82,7 @@ export function PageHero({
               href="/services/deep-cleaning"
               className="promo-chip mt-6"
             >
-              <Leaf variant="maple" tone="brand" className="size-4" />
+              <Snowflake variant="crystal" tone="brand" className="size-4" />
               {business.promo}
             </Link>
           )}

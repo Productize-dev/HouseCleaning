@@ -109,8 +109,8 @@ export function About() {
               </div>
               <div className="image-frame relative aspect-square">
                 <Image
-                  src="/images/flyer-thanksgiving.jpg"
-                  alt="Fresh Cleaning Place Thanksgiving cleaning flyer — 20% off first cleaning"
+                  src={stockImages.livingRoomDetail.src}
+                  alt={stockImages.livingRoomDetail.alt}
                   fill
                   className="object-cover object-top"
                   sizes="250px"
