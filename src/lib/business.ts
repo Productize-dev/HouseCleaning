@@ -25,7 +25,7 @@ export const business = {
   serviceRegion: "Milwaukee, Kenosha, Racine, and Waukesha Counties",
   serviceRegionShort: "4-county service area",
   promo:
-    "Holiday-ready before Christmas — 20% OFF your first deep clean",
+    "Get your home clean and ready for Christmas — 20% OFF your first cleaning",
   /** Toggle Christmas snowflake accents without touching SEO content */
   showSeasonalDecor: true,
   nextdoorUrl:

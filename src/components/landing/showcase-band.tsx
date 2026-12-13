@@ -35,7 +35,7 @@ export function ShowcaseBand() {
               />
               <div className="image-overlay-bottom" />
               <figcaption className="absolute inset-x-0 bottom-0 p-6 text-white">
-                <p className="text-xs font-bold uppercase tracking-widest text-amber">
+                <p className="text-xs font-bold uppercase tracking-widest text-fresh">
                   {item.label}
                 </p>
                 <p className="mt-1 text-lg font-semibold">{item.caption}</p>

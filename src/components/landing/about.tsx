@@ -109,8 +109,8 @@ export function About() {
               </div>
               <div className="image-frame relative aspect-square">
                 <Image
-                  src={stockImages.livingRoomDetail.src}
-                  alt={stockImages.livingRoomDetail.alt}
+                  src={stockImages.christmasFlyer.src}
+                  alt={stockImages.christmasFlyer.alt}
                   fill
                   className="object-cover object-top"
                   sizes="250px"

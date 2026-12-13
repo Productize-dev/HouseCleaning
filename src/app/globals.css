@@ -50,39 +50,39 @@
 }
 
 :root {
-  /* Clean white + forest green + Christmas crimson + frost */
+  /* Christmas flyer palette — royal blue + bright green + frost */
   --background: #ffffff;
-  --foreground: #1c2a22;
+  --foreground: #14233a;
   --card: #ffffff;
-  --card-foreground: #1c2a22;
+  --card-foreground: #14233a;
   --popover: #ffffff;
-  --popover-foreground: #1c2a22;
-  --primary: #1f4d38;
+  --popover-foreground: #14233a;
+  --primary: #163a7a;
   --primary-foreground: #ffffff;
-  --fresh: #2f6b4f;
+  --fresh: #36b83a;
   --fresh-foreground: #ffffff;
-  --brand: #c41e3a;
+  --brand: #1e4ba8;
   --brand-foreground: #ffffff;
   --amber: #c9a227;
-  --amber-foreground: #1c2a22;
-  --frost: #7eb8da;
+  --amber-foreground: #14233a;
+  --frost: #7eb6e8;
   --frost-foreground: #12324a;
-  --secondary: #f3f7f5;
-  --secondary-foreground: #1c2a22;
-  --muted: #eef3f0;
-  --muted-foreground: #5c6b60;
-  --accent: #fff1f3;
-  --accent-foreground: #8a1a2b;
+  --secondary: #eef4fb;
+  --secondary-foreground: #14233a;
+  --muted: #e8eef6;
+  --muted-foreground: #5a6b7d;
+  --accent: #e8f1fc;
+  --accent-foreground: #163a7a;
   --destructive: #dc2626;
-  --border: #dce6e0;
-  --input: #dce6e0;
-  --ring: #c41e3a;
+  --border: #d5e0ec;
+  --input: #d5e0ec;
+  --ring: #1e4ba8;
   --radius: 0.875rem;
-  --shadow-glow: 0 0 48px -12px rgba(196, 30, 58, 0.4);
-  --shadow-card: 0 4px 24px -4px rgba(28, 42, 34, 0.06);
-  --shadow-card-hover: 0 20px 40px -12px rgba(28, 42, 34, 0.12);
-  --shadow-premium: 0 25px 50px -12px rgba(28, 42, 34, 0.16);
-  --shadow-image: 0 20px 40px -16px rgba(28, 42, 34, 0.18);
+  --shadow-glow: 0 0 48px -12px rgba(30, 75, 168, 0.4);
+  --shadow-card: 0 4px 24px -4px rgba(20, 35, 58, 0.06);
+  --shadow-card-hover: 0 20px 40px -12px rgba(20, 35, 58, 0.12);
+  --shadow-premium: 0 25px 50px -12px rgba(20, 35, 58, 0.16);
+  --shadow-image: 0 20px 40px -16px rgba(20, 35, 58, 0.18);
 }
 
 @layer base {

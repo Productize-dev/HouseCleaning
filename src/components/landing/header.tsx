@@ -18,7 +18,7 @@ export function Header() {
             className="inline-flex items-center gap-1.5 font-medium hover:underline"
           >
             {business.showSeasonalDecor && (
-              <Snowflake variant="crystal" className="size-3.5 text-[#f7d6dc]" />
+              <Snowflake variant="crystal" className="size-3.5 text-[#b8d6ff]" />
             )}
             {business.promo}
           </Link>

@@ -57,7 +57,7 @@ export function Hero() {
                   {business.showSeasonalDecor && (
                     <Snowflake
                       variant="crystal"
-                      className="mb-1 size-5 text-[#f7d6dc] sm:size-6"
+                      className="mb-1 size-5 text-[#b8d6ff] sm:size-6"
                     />
                   )}
                   <span className="text-3xl font-black leading-none tracking-tight sm:text-4xl lg:text-5xl">
@@ -72,7 +72,7 @@ export function Hero() {
                     First cleaning — Christmas special
                   </p>
                   <p className="text-sm leading-snug text-muted-foreground sm:text-base">
-                    Guest-ready deep clean before the holidays. New clients only.
+                    Get your home clean and ready for Christmas. New clients only.
                   </p>
                   <span className="mt-1 inline-flex items-center gap-1 text-sm font-semibold text-brand">
                     Claim offer
@@ -237,8 +237,8 @@ export function Hero() {
               aria-label="Christmas cleaning special — 20% off first cleaning. Learn about deep cleaning."
             >
               <Image
-                src={stockImages.livingRoomDetail.src}
-                alt={stockImages.livingRoomDetail.alt}
+                src={stockImages.christmasFlyer.src}
+                alt={stockImages.christmasFlyer.alt}
                 fill
                 priority
                 className="object-cover object-center"
